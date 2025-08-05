@@ -1,0 +1,23 @@
+{
+  "name": "projectmanagmentsystem",
+  "version": "1.0.0",
+  "description": "a project managment system ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js",
+    "fix": "npx prettier . --write"
+  },
+  "keywords": [
+    "project",
+    "management",
+    "backend",
+    "api"
+  ],
+  "author": "faraz mobeen",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
